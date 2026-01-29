@@ -1,0 +1,14 @@
+D:\Users\is2212_oes\Desktop\ShopDebugPractice\ShopDebugPractice\obj\Debug\net8.0\ShopDebugPractice.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\is2212_oes\Desktop\ShopDebugPractice\ShopDebugPractice\obj\Debug\net8.0\ShopDebugPractice.AssemblyInfoInputs.cache
+D:\Users\is2212_oes\Desktop\ShopDebugPractice\ShopDebugPractice\obj\Debug\net8.0\ShopDebugPractice.AssemblyInfo.cs
+D:\Users\is2212_oes\Desktop\ShopDebugPractice\ShopDebugPractice\obj\Debug\net8.0\ShopDebugPractice.csproj.CoreCompileInputs.cache
+D:\Users\is2212_oes\Desktop\ShopDebugPractice\ShopDebugPractice\bin\Debug\net8.0\ShopDebugPractice.exe
+D:\Users\is2212_oes\Desktop\ShopDebugPractice\ShopDebugPractice\bin\Debug\net8.0\ShopDebugPractice.deps.json
+D:\Users\is2212_oes\Desktop\ShopDebugPractice\ShopDebugPractice\bin\Debug\net8.0\ShopDebugPractice.runtimeconfig.json
+D:\Users\is2212_oes\Desktop\ShopDebugPractice\ShopDebugPractice\bin\Debug\net8.0\ShopDebugPractice.dll
+D:\Users\is2212_oes\Desktop\ShopDebugPractice\ShopDebugPractice\bin\Debug\net8.0\ShopDebugPractice.pdb
+D:\Users\is2212_oes\Desktop\ShopDebugPractice\ShopDebugPractice\obj\Debug\net8.0\ShopDebugPractice.dll
+D:\Users\is2212_oes\Desktop\ShopDebugPractice\ShopDebugPractice\obj\Debug\net8.0\refint\ShopDebugPractice.dll
+D:\Users\is2212_oes\Desktop\ShopDebugPractice\ShopDebugPractice\obj\Debug\net8.0\ShopDebugPractice.pdb
+D:\Users\is2212_oes\Desktop\ShopDebugPractice\ShopDebugPractice\obj\Debug\net8.0\ShopDebugPractice.genruntimeconfig.cache
+D:\Users\is2212_oes\Desktop\ShopDebugPractice\ShopDebugPractice\obj\Debug\net8.0\ref\ShopDebugPractice.dll
